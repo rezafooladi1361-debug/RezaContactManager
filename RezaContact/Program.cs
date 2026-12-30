@@ -1,40 +1,82 @@
 ﻿
-Console.WriteLine("================================");
-Console.WriteLine("      REZA CONTACT MANAGER     ");
-Console.WriteLine("================================");
+using System;
+using System.Collections.Generic;
 
-Console.WriteLine("1. Add Contact");
-Console.WriteLine("2. View Contacts");
-Console.WriteLine("3. Search Contact");
-Console.WriteLine("4. Delete Contact");
-Console.WriteLine("5. Exit");
+List<string> names = new List<string>();
+List<string> phones = new List<string>();
 
-Console.WriteLine("--------------------------------");
-Console.Write("Please select an option: ");
+bool running = true;
 
-string choice = Console.ReadLine() ?? "";
+while (running)
+{
+    Console.Clear();
 
-Console.WriteLine("You selected: " + choice);
+    Console.WriteLine("================================");
+    Console.WriteLine("      REZA CONTACT MANAGER");
+    Console.WriteLine("================================");
 
-Console.WriteLine("--------------------------------");
-Console.WriteLine("About My Project");
-Console.WriteLine("Project Name: RezaContactManager");
-Console.WriteLine("Language: C#");
-Console.WriteLine("Version: 1.0");
-Console.WriteLine("--------------------------------");
+    Console.WriteLine("1. Add Contact");
+    Console.WriteLine("2. View Contacts");
+    Console.WriteLine("3. Search Contact");
+    Console.WriteLine("4. Delete Contact");
+    Console.WriteLine("5. Exit");
 
-Console.WriteLine();
-Console.WriteLine("Add New Contact");
+    Console.WriteLine("--------------------------------");
+    Console.Write("Please select an option: ");
 
-Console.Write("Enter contact name: ");
-string name = Console.ReadLine() ?? "";
+    string choice = Console.ReadLine() ?? "";
 
-Console.Write("Enter phone number: ");
-string phone = Console.ReadLine() ?? "";
+    if (choice == "1")
+    {
+        Console.Write("Enter contact name: ");
+        string name = Console.ReadLine() ?? "";
 
-Console.WriteLine();
-Console.WriteLine("Contact Information:");
-Console.WriteLine("Name: " + name);
-Console.WriteLine("Phone: " + phone);
+        Console.Write("Enter phone number: ");
+        string phone = Console.ReadLine() ?? "";
 
-Console.ReadKey();
+        names.Add(name);
+        phones.Add(phone);
+
+        Console.WriteLine("Contact added successfully!");
+    }
+    else if (choice == "2")
+    {
+        Console.WriteLine("Contact List:");
+
+        for (int i = 0; i < names.Count; i++)
+        {
+            Console.WriteLine("Name: " + names[i]);
+            Console.WriteLine("Phone: " + phones[i]);
+            Console.WriteLine("--------------------------------");
+        }
+
+        if (names.Count == 0)
+        {
+            Console.WriteLine("No contacts found.");
+        }
+    }
+    else if (choice == "3")
+    {
+    }
+    else if (choice == "4")
+    {
+        Console.WriteLine("Delete Contact - Coming Soon!");
+    }
+    else if (choice == "5")
+    {
+        Console.WriteLine("Goodbye!");
+        running = false;
+    }
+    else
+    {
+        Console.WriteLine("Invalid Option!");
+    }
+
+    if (running)
+    {
+        Console.WriteLine();
+        Console.WriteLine("Press any key to return to menu...");
+        Console.ReadKey();
+    }
+}
+
