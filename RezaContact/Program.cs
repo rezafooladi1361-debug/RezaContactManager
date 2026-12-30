@@ -1,6 +1,6 @@
 ﻿
 Console.WriteLine("================================");
-Console.WriteLine("      REZA CONTACT MANAGER");
+Console.WriteLine("      REZA CONTACT MANAGER     ");
 Console.WriteLine("================================");
 
 Console.WriteLine("1. Add Contact");
