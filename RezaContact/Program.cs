@@ -1,5 +1,19 @@
 ﻿
-Console.WriteLine("Hello, World!");
-Console.WriteLine("rezafooladi");
-Console.WriteLine("Feature/Add-contact");
+Console.WriteLine("================================");
+Console.WriteLine("      REZA CONTACT MANAGER");
+Console.WriteLine("================================");
+
+Console.WriteLine("1. Add Contact");
+Console.WriteLine("2. View Contacts");
+Console.WriteLine("3. Search Contact");
+Console.WriteLine("4. Delete Contact");
+Console.WriteLine("5. Exit");
+
+Console.WriteLine("--------------------------------");
+Console.Write("Please select an option: ");
+
+string choice = Console.ReadLine() ?? "";
+
+Console.WriteLine("You selected: " + choice);
+
 Console.ReadKey();
