@@ -23,4 +23,18 @@ Console.WriteLine("Language: C#");
 Console.WriteLine("Version: 1.0");
 Console.WriteLine("--------------------------------");
 
+Console.WriteLine();
+Console.WriteLine("Add New Contact");
+
+Console.Write("Enter contact name: ");
+string name = Console.ReadLine() ?? "";
+
+Console.Write("Enter phone number: ");
+string phone = Console.ReadLine() ?? "";
+
+Console.WriteLine();
+Console.WriteLine("Contact Information:");
+Console.WriteLine("Name: " + name);
+Console.WriteLine("Phone: " + phone);
+
 Console.ReadKey();
